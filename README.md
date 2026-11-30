@@ -2,7 +2,7 @@ Proyecto Final: Sistema Integrado Misión Órbita
 
 Universidad CENFOTEC
 Curso: Principios de Programación 1 (SOFT-01)
-Estudiante: Rony Sánchez Masís
+Estudiante: Rony Gerardo Sánchez Masís
 Modalidad: Individual
 Lenguaje de programación: Python
 
